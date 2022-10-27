@@ -1,12 +1,17 @@
-# IEEE-Tempate
-IEEE System Requirements Specification Template
+# Software Engineering: VR-Chess
+Version 1.0 
+Prepared by Eric Smrkovsky
+California State University, Fresno
+9/15/2022
 
-# Software Requirements Specification
-## For  <project name>
-Version 1.0 approved
-Prepared by <author>
-<organization>
-<date created>
+## VR-Chess Team Members
+| Team Member | Role | 
+| -- | -- | 
+| Eric Smrkovsky | Project Manager |  
+| Christian Leon | Back End Developer |   
+| Brett Harris | Graphics Design and Visuals |      
+| Jose Fernando Jimenez Chavez | Lead Technical Designer ™️ |
+| Jacob Miller | Front End Developer |            
 
 Table of Contents
 =================
@@ -48,14 +53,16 @@ Table of Contents
 
 
 ## Revision History
-| Name | Date    | Reason For Changes  | Version   |
+| Name        | Date       | Version   | Description
 | ---- | ------- | ------------------- | --------- |
-|      |         |                     |           |
+| Milestone one | 10/20/2022 | 1.0 | Scene with chairs, table, chess board, and movable pieces. No collision functionality.  |
 |      |         |                     |           |
 |      |         |                     |           |
 
+
 ## 1. Introduction
 ### 1.1 Purpose 
+The purpose of this document 
 Identify the product whose software requirements are specified in this document, including the revision or release number. Describe the scope of the product that is covered by this SRS, particularly if this SRS describes only part of the system or a single subsystem.
 
 ### 1.2 Document Conventions
