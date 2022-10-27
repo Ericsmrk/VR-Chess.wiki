@@ -10,7 +10,7 @@ California State University, Fresno
 | Eric Smrkovsky | Project Manager |  
 | Christian Leon | Back End Developer |   
 | Brett Harris | Graphics Design and Visuals |      
-| Jose Fernando Jimenez Chavez | Lead Technical Designer ™️ |
+| Jose Fernando Jimenez Chavez | Lead Technical Designer |
 | Jacob Miller | Front End Developer |            
 
 Table of Contents
@@ -62,11 +62,9 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Purpose 
-The purpose of this document 
-Identify the product whose software requirements are specified in this document, including the revision or release number. Describe the scope of the product that is covered by this SRS, particularly if this SRS describes only part of the system or a single subsystem.
-
+This version of VR-Chess is a web-based Virtual reality experience. The purpose of this document is to provide a detailed overview of the system requirements for VR-Chess Version 2.0. This document also gives an overall description of the software components used during the design and development phases.
 ### 1.2 Document Conventions
-Describe any standards or typographical conventions that were followed when writing this SRS, such as fonts or highlighting that have special significance. For example, state whether priorities  for higher-level requirements are assumed to be inherited by detailed requirements, or whether every requirement statement is to have its own priority.
+This document was designed to be submitted as a deliverable for a project submission in a college-level software engineering course. Some sections will pertain to specific project requirements, such as System Requirement Specification, Github Workflow Documentation, and Resources Learned. The highest level requirement in this document is described as a milestone. A milestone is a functional version containing requirements related to the features from within the scope of the specified version of VR-Chess.  
 ### 1.3 Intended Audience and Reading Suggestions
 Describe the different types of reader that the document is intended for, such as developers, project managers, marketing staff, users, testers, and documentation writers. Describe what the rest of this SRS contains and how it is organized. Suggest a sequence for reading the document, beginning with the overview sections and proceeding through the sections that are most pertinent to each reader type.
 ### 1.4 Product Scope
