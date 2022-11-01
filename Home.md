@@ -18,9 +18,9 @@ Table of Contents
   * [Revision History](#revision-history)
   * [Introduction](#1-introduction)
     * 1.1 [Purpose](#11-purpose)
-    * 1.2 [Product Scope](#14-product-scope)
+    * 1.2 [Product Scope](#12-product-scope)
     * 1.3 [Intended Audience](#13-intended-audience)
-    * 1.4 [Document Conventions](#12-document-conventions)
+    * 1.4 [Document Conventions](#14-document-conventions)
     * 1.5 [Definitions](#15-definitions)
   * [Overall Description](#overall-description)
     * 2.1 [Product Perspective](#21-product-perspective)
@@ -66,7 +66,7 @@ This version of VR-Chess is a web-based Virtual reality experience. The purpose 
 ### 1.2 Product Scope
 This product aims to bring a fully functional chess game to a virtual setting for use by one or two players. VR Chess will benefit anyone who wants to experience a game of Chess in fully immersive virtual reality. VR_Chess will provide an outlet to practice Chess skills and communicate with Chess friends. The user experience will be of utmost importance when designing the look and feel of the VR Chess experience. The software development team for VR Chess will strive to create an experience that could be transitioned over to the upcoming Metaverse, providing competition for the first Chess experience on the platform. This look to the future value of Chess in the Metaverse brings the most value to potential investors.
 ### 1.3 Intended Audience
-Describe the different types of reader that the document is intended for, such as developers, project managers, marketing staff, users, testers, and documentation writers. Describe what the rest of this SRS contains and how it is organized. Suggest a sequence for reading the document, beginning with the overview sections and proceeding through the sections that are most pertinent to each reader type.
+This document will be helpful to the clients and developers involved with developing and maintaining the VR-Chess software. It will provide a roadmap for the development team to follow when implementing the product's features. This System Requirements document looks into the development process for stakeholders and other relevant parties. 
 ### 1.4 Document Conventions
 This document was designed to be submitted as a deliverable for a project submission in a college-level software engineering course. Some sections will pertain to specific project requirements, such as System Requirement Specification, Github Workflow Documentation, and Resources Learned. The highest level requirement in this document is described as a milestone. A milestone is a functional version containing requirements related to the features from within the scope of the specified version of VR-Chess.
 ### 1.5 Definitions
