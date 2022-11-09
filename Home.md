@@ -25,10 +25,8 @@ Table of Contents
   * [Overall Description](#overall-description)
     * 2.1 [Product Overview](#21-product-overview)
     * 2.2 [Product Functional Requirements](#22-product-functional-requirements)
-    * 2.3 [User Classes and Characteristics](#23-user-classes-and-characteristics)
-    * 2.4 [Operating Environment](#24-operating-environment)
-    * 2.5 [Design and Implementation Constraints](#25-design-and-implementation-constraints)
-    * 2.6 [Assumptions and Dependencies](#26-assumptions-and-dependencies)
+    * 2.3 [Design and Implementation Constraints](#25-design-and-implementation-constraints)
+    * 2.4 [Assumptions and Dependencies](#26-assumptions-and-dependencies)
   * [External Interface Requirements](#external-interface-requirements)
     * 3.1 [User Interfaces](#31-user-interfaces)
     * 3.2 [Hardware Interfaces](#32-hardware-interfaces)
@@ -68,24 +66,22 @@ Describe the context and origin of the product being specified in this SRS. For 
 ![](https://github.com/Ericsmrk/VR-Chess/blob/main/images/use_case_diagram.PNG)
 ### 2.2 Product Functional Requirements
 Summarize the major functions the product must perform or must let the user perform. Details will be provided in Section 3, so only a high level summary (such as a bullet list) is needed here. Organize the functions to make them understandable to any reader of the SRS. A picture of the major groups of related requirements and how they relate, such as a top level data flow diagram or object class diagram, is often effective.
-### 2.3 User Classes and Characteristics
-Identify the various user classes that you anticipate will use this product. User classes may be differentiated based on frequency of use, subset of product functions used, technical expertise, security or privilege levels, educational level, or experience. Describe the pertinent characteristics of each user class. Certain requirements may pertain only to certain user classes. Distinguish the most important user classes for this product from those who are less important to satisfy.
-### 2.4 Operating Environment
-Describe the environment in which the software will operate, including the hardware platform, operating system and versions, and any other software components or applications with which it must peacefully coexist.
-### 2.5 Design and Implementation Constraints
+### 2.3 Design and Implementation Constraints
 Describe any items or issues that will limit the options available to the developers. These might include: corporate or regulatory policies; hardware limitations (timing requirements, memory requirements); interfaces to other applications; specific technologies, tools, and databases to be used; parallel operations; language requirements; communications protocols; security considerations; design conventions or programming standards (for example, if the customer’s organization will be responsible for maintaining the delivered software).
-### 2.6 Assumptions and Dependencies
+### 2.4 Assumptions and Dependencies
 List any assumed factors (as opposed to known facts) that could affect the requirements stated in the SRS. These could include third-party or commercial components that you plan to use, issues around the development or operating environment, or constraints. The project could be affected if these assumptions are incorrect, are not shared, or change. Also identify any dependencies the project has on external factors, such as software components that you intend to reuse from another project, unless they are already documented elsewhere (for example, in the vision and scope document or the project plan).
-## External Interface Requirements
-### 3.1 User Interfaces
+## Specific Requirements
+### 3.1 External Interface Requirements
+### 3.1.1 User Interfaces
 Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.
-### 3.2 Hardware Interfaces
+### 3.1.2 Hardware Interfaces
 Describe the logical and physical characteristics of each interface between the software product and the hardware components of the system. This may include the supported device types, the nature of the data and control interactions between the software and the hardware, and communication protocols to be used.
-### 3.3 Software Interfaces
+### 3.1.3 Software Interfaces
 Describe the connections between this product and other specific software components (name and version), including databases, operating systems, tools, libraries, and integrated commercial components. Identify the data items or messages coming into the system and going out and describe the purpose of each. Describe the services needed and the nature of communications. Refer to documents that describe detailed application programming interface protocols. Identify data that will be shared across software components. If the data sharing mechanism must be implemented in a specific way (for example, use of a global data area in a multitasking operating system), specify this as an implementation constraint.
-### 3.4 Communications Interfaces
-Describe the requirements associated with any communications functions required by this product, including e-mail, web browser, network server communications protocols, electronic forms, and so on. Define any pertinent message formatting. Identify any communication standards that will be used, such as FTP or HTTP. Specify any communication security or encryption issues, data transfer rates, and synchronization mechanisms.
-## Other Nonfunctional Requirements
+### 3.2 Functional Requirements
+### 3.3 UMl Diagrams
+### 3.4 Database
+## 4 Non-Functional Requirements
 ### 4.1 Performance Requirements
 If there are performance requirements for the product under various circumstances, state them here and explain their rationale, to help the developers understand the intent and make suitable design choices. Specify the timing relationships for real time systems. Make such requirements as specific as possible. You may need to state performance requirements for individual functional requirements or features.
 ### 4.2 Safety Requirements
