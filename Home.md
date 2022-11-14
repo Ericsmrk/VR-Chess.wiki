@@ -58,13 +58,13 @@ This document will be helpful to the clients and developers involved with develo
 ### 1.4 Document Conventions
 This document was designed to be submitted as a deliverable for a project submission in a college-level software engineering course. Some sections will pertain to specific project requirements, such as System Requirement Specification, Github Workflow Documentation, and Resources Learned. The highest level requirement in this document is described as a milestone. A milestone is a functional version containing requirements related to the features from within the scope of the specified version of VR-Chess.
 ### 1.5 Glossary of Terms
-NAF -> Networked A-Frame
-DFD -> Data Flow Diagram
-FR -> Functional Requirement
-NFR -> Non-Functional Requirement
-UML -> Unified Modeling Language
-DB -> DataBase
-VR -> Virtual Reality
+NAF -> Networked A-Frame  
+DFD -> Data Flow Diagram  
+FR -> Functional Requirement  
+NFR -> Non-Functional Requirement  
+UML -> Unified Modeling Language  
+DB -> DataBase  
+VR -> Virtual Reality  
 
 ## Overall Description
 ### 2.1 Product Overview
